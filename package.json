@@ -12,7 +12,7 @@
 		"url": "git+https://github.com/jasonromulus/SPD-Project-1.2.git"
 	},
 	"author": "Jason Romulus and Nolan Kovacik",
-	"license": "ISC",
+	"license": "MIT",
 	"bugs": {
 		"url": "https://github.com/jasonromulus/SPD-Project-1.2/issues"
 	},

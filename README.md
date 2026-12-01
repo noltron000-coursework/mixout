@@ -1,3 +1,5 @@
+[![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
+
 # MixOut
 > See our blog posts about this project!  
 > Nolan's article: https://medium.com/p/1227cdabd48b/  
